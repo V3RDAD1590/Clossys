@@ -3,9 +3,12 @@ The legendary private network protocol.
 
 This will be a big upgrade of the previous 4.3.3 version made by H4xx0rz & N3uro
 
+[![DOI](https://zenodo.org/badge/github/1500108089.svg)](https://doi.org/10.5281/zenodo.25584902)
+
+Clossys4.3.3 in the past running  AF_INET IPV9_INET as a kernel module. (2017):
 <img width="1280" height="720" alt="n3uro_1" src="https://github.com/user-attachments/assets/1dbce966-960d-4d4c-9ef7-42db8c7a8222" />
 
-## Nemesis
+Clossys4.3.5.exe only working version; currently running on windows (linux compatible): 
 <img width="1412" height="846" alt="image" src="https://github.com/user-attachments/assets/9835a18a-4b8a-41b7-81f3-01da0505b877" />
 
 The only true CLOS licence is the one signed by the key in `issuer_nemesis.pub`. A build carrying any other key is not Nemesis. Forks must use their own plate and name.
