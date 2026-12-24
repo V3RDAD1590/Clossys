@@ -1,10 +1,11 @@
-# Clossys 4.5.3
+# Clossys
+The legendary private network protocol.
+This will be a big upgrade of the previous 4.3.3 version made by H4xx0rz & N3uro
 
-Closed shell system. A private network: you enter with an invite.
+<img width="1280" height="720" alt="n3uro_1" src="https://github.com/user-attachments/assets/1dbce966-960d-4d4c-9ef7-42db8c7a8222" />
 
-The commands are in `clossys4.5.3使用手册.txt`.
-
-## The CLOS licence
+## Nemesis
+<img width="1412" height="846" alt="image" src="https://github.com/user-attachments/assets/9835a18a-4b8a-41b7-81f3-01da0505b877" />
 
 The only true CLOS licence is the one signed by the key in `issuer_nemesis.pub`. A build carrying any other key is not Nemesis. Forks must use their own plate and name.
 
@@ -36,8 +37,7 @@ Put `build\bin\liboqs.dll` into `oqs\bin\` beside the program.
 
 ## Status
 
-Unaudited. Do not rely on it for protection.
+Unaudited demo - true build is several versions ahead. for my privacy purposes.
+Do not rely on it for protection.
 
 Licence of the code: PolyForm Noncommercial 1.0.0, see `LICENSE`.
-
-V3RDAD
