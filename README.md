@@ -1,6 +1,4 @@
 # Clossys
-The legendary private network protocol.
-
 This will be a big upgrade of the previous 4.3.3 version made by H4xx0rz & N3uro
 
 [![DOI](https://zenodo.org/badge/github/1500108089.svg)](https://doi.org/10.5281/zenodo.25584902)
